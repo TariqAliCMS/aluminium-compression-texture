@@ -76,38 +76,15 @@ into a single peak at <101> (right).
 
 ### Cube, Goss or fibre?
 
-The volume within 15° of each ideal component, with the compression axis taken as the sheet
-normal (ND):
+- **No cube.** Cube {001}<100> (0 % of the volume) is a recrystallisation texture and is not
+  produced by deformation alone.
+- **No separate Goss.** Without a rolling direction, Goss {110}<001> is only one part of the
+  <110> fibre: swapping the reference direction from y to z changes it from 11 % to 2 %.
+- **The texture is a <110> compression fibre,** the stable end orientation for slip on the
+  {111}<110> systems in FCC metals.
 
-| component | random | initial | final, RD = y | final, RD = z |
-|---|---|---|---|---|
-| Cube {001}<100> | 2.3 % | 0 % | **0 %** | **0 %** |
-| Rotated cube {001}<110> | 2.3 % | 0 % | **0 %** | **0 %** |
-| Goss {110}<001> | 2.3 % | 0 % | 2.0 % | 11.4 % |
-| Rotated Goss {110}<110> | 2.3 % | 0 % | 11.4 % | 2.0 % |
-| Brass {110}<112> | 4.6 % | 16.1 % | 18.3 % | 9.4 % |
-| Copper {112}<111> | 4.6 % | 6.0 % | 0.7 % | 4.5 % |
-| S {123}<634> | 9.1 % | 23.4 % | 5.4 % | 6.7 % |
-| {111}<110> | 4.5 % | 5.2 % | 1.0 % | 0.2 % |
-
-- **No cube texture.** Cube {001}<100> is the recrystallisation texture of aluminium and is
-  not stable under deformation. A crystal-plasticity model without recrystallisation should
-  not produce it, and it does not.
-- **No separate Goss texture.** Goss, rotated Goss and Brass all put {110} normal to the
-  compression axis: they are points on the same <110> fibre. Uniaxial compression has no
-  rolling direction, so they cannot be told apart. Swapping the reference direction from y to
-  z exchanges Goss and rotated Goss exactly (11.4 % ↔ 2.0 %).
-- **The texture is a <110> compression fibre.** Slip on the {111}<110> systems rotates the
-  compression axis towards <110>. There the active slip systems are symmetric, their
-  rotations cancel and the orientation becomes stable. Orientations near <111> are unstable
-  and empty out.
-
-Rolling would give the β-fibre (Copper, S, Brass). Annealing would be needed for cube.
-
-**Limitation.** With only 20 grains the starting texture is not truly random: by chance,
-Brass and S start above random. The fibre is therefore patchy, and individual component
-fractions carry sampling noise. The type of texture is reliable; accurate intensities would
-need several hundred grains.
+With only 20 grains the fibre is patchy; the type of texture is reliable, but accurate
+intensities would need several hundred grains.
 
 ## Run
 
