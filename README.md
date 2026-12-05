@@ -74,18 +74,6 @@ into a single peak at <101> (right).
 | <111> | 14 % | 9 % | 7 % | 5 % | **2 %** |
 | <100> | 10 % | 0 % | 0 % | 0 % | **0 %** |
 
-### Orientation distribution function
-
-<p align="center"><img src="figures/odf_sections.png" width="100%"></p>
-
-The intensity lies on the lines where an ideal <110> fibre must appear:
-
-| region | intensity (multiples of random) |
-|---|---|
-| <110> fibre, φ₂ = 0°, Φ = 45° | 3.1 |
-| <110> fibre, φ₂ = 45°, Φ = 90° | 4.1 |
-| <111> along the axis, φ₂ = 45°, Φ = 55° | 0.14 |
-
 ### Cube, Goss or fibre?
 
 The volume within 15° of each ideal component, with the compression axis taken as the sheet
@@ -148,12 +136,10 @@ post-processing tools needed, and write every figure to `figures/` and every tab
 | `scripts/stress_strain.py` | volume-averaged stress–strain curve |
 | `scripts/deformation_movies.py` | 3D stress and grain movies |
 | `scripts/texture_distribution.py` | pole figures and inverse pole figures |
-| `scripts/odf_sections.py` | orientation distribution function |
 | `scripts/texture_components.py` | volume fractions of ideal texture components |
 | `results/stress_strain.csv` | strain, stresses and stretches every 10 steps |
 | `results/compression_axis_fractions.csv` | fibre fractions against strain |
 | `results/texture_components.csv` | component fractions |
-| `results/odf_final.npz` | final ODF on a 2.5° grid |
 | `results/convergence_log.sta` | solver convergence for every step |
 
 ## Author
