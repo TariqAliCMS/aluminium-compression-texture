@@ -9,7 +9,7 @@ out = SpectralOutput(sys.argv[1] if len(sys.argv) > 1 else default_output())
 N = out.grid[0]
 grain = out.grain(0)
 ss = np.loadtxt(os.path.join(RESULTS, "stress_strain.csv"), delimiter=",")
-plt.rcParams.update({"font.size": 16})
+plt.rcParams.update({"font.size": 26})
 SHADE = {"top": 1.0, "front": 0.86, "side": 0.72}
 
 
@@ -51,7 +51,7 @@ def draw(ax, F, rgba, edges=None):
 
 def frame(k, kind, F, vm):
     fig = plt.figure(figsize=(13, 8))
-    ax = fig.add_axes([-0.06, -0.02, 0.86, 1.02], projection="3d", computed_zorder=False)
+    ax = fig.add_axes([-0.1, -0.08, 0.9, 1.0], projection="3d", computed_zorder=False)
     if kind == "stress":
         f = gaussian_filter(vm, 1.0, mode="wrap")
         lo, hi = np.percentile(f, [2, 98])
@@ -63,13 +63,12 @@ def frame(k, kind, F, vm):
         gf = faces(grain)
         draw(ax, F, {key: cmap(norm(v)) for key, v in gf.items()}, {key: boundaries(v) for key, v in gf.items()})
         label = "grain index"
-    cax = fig.add_axes([0.86, 0.12, 0.025, 0.7])
+    cax = fig.add_axes([0.82, 0.1, 0.035, 0.66])
     cb = fig.colorbar(cm.ScalarMappable(norm, cmap), cax=cax)
     if kind == "grain":
         cb.set_ticks([1, 6, 11, 16, 20])
-    cax.set_title(label, fontsize=17, fontweight="bold", pad=14)
-    fig.text(0.05, 0.92, f"true strain {ss[k,1]:.2f}    stress {ss[k,2]:.0f} MPa", fontsize=18)
-    fig.text(0.05, 0.87, "compression along the vertical axis; black frame = original cube", fontsize=13, color="0.35")
+    cax.set_title(label, fontsize=30, fontweight="bold", pad=22)
+    fig.text(0.04, 0.9, f"strain {ss[k,1]:.2f}   ·   {ss[k,2]:.0f} MPa", fontsize=38, fontweight="bold")
     return fig
 
 
