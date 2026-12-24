@@ -23,7 +23,7 @@ axis**: the classic compression texture of face-centred cubic metals.
 | solver | DAMASK 2.0.3, spectral (FFT) solver, finite strain |
 | microstructure | 20 grains, Voronoi tessellation, random orientations, 64 × 64 × 64 grid, periodic |
 | crystal | FCC, 12 {111}<110> slip systems, phenomenological power law |
-| elasticity | C₁₁ = 106.75 GPa, C₁₂ = 60.41 GPa, C₄₄ = 28.34 GPa (Zener anisotropy 1.22) |
+| elasticity | C₁₁ = 106.75 GPa, C₁₂ = 60.41 GPa, C₄₄ = 28.34 GPa (Zener anisotropy ratio A = 1.22) |
 | plasticity | τ₀ = 12.5 MPa, τ_sat = 75 MPa, h₀ = 60 MPa, a = 2.25, n = 50, γ̇₀ = 10⁻³ s⁻¹ |
 | loading | uniaxial compression along x at Ḟ = −10⁻³ s⁻¹, lateral faces stress-free |
 | tolerance | relative divergence error 10⁻² |
